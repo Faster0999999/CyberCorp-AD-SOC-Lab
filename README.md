@@ -85,6 +85,8 @@ All incidents are simulations. There is no central SIEM, LAPS is not in place, a
 
 ## Version 2 (coming soon)
 
+![CyberCorp Version 2 plan](v2.png)
+
 - [ ] Sysmon and Wazuh SIEM with central logs
 - [ ] LAPS
 - [ ] DNS and time source improvements on the Domain Controllers
